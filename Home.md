@@ -243,9 +243,7 @@ Default value is `1`.
 
 The remaining methods are all unique methods added to the ITurtle module.
 
-This section covers a small list of extra, commonly used turtle maneuvers, as well as a few other miscellaneous QoL methods added.
-
-The latter section will cover the more complex looping methods to give developers a flexible system to compose specific looped instructions with.
+This section covers a small list of extra, commonly used turtle maneuvers, as well as a few other miscellaneous QoL methods added. The latter section will cover the more complex looping methods to give developers a flexible system to compose specific looped instructions with.
 
 ---
 
