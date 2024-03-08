@@ -356,7 +356,7 @@ Should be `"north"`, `"south"`, `"east"`, or `"west"`.
 
 ---
 
-`setDirection(direction)`
+[⮥](#iturtle-api-documentation) <a name="setDirection"></a>`setDirection(direction)`
   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Rotates the robot to face the cardinal direction provided. Resulting  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;direction is based off of how `registerDirection` was calibrated.
