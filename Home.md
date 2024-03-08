@@ -47,7 +47,7 @@ Default value is `1`.
 
 ---
 
-`up([count])`
+<a name="up"></a>`up([count])`
   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Move the turtle up by a certain number of blocks.
   
@@ -63,7 +63,7 @@ Default value is `1`.
 
 ---
 
-`down([count])`
+<a name="down"></a>`down([count])`
   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Move the turtle down by a certain number of blocks.
   
@@ -79,7 +79,7 @@ Default value is `1`.
 
 ---
 
-`turnLeft([count])`
+<a name="turnLeft"></a>`turnLeft([count])`
   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Rotate the turtle left in increments of 90 degrees.
   
@@ -95,7 +95,7 @@ Default value is `1`.
 
 ---
 
-`turnRight([count])`
+<a name="turnRight"></a>`turnRight([count])`
   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Rotate the turtle right in increments of 90 degrees.
   
@@ -111,7 +111,7 @@ Default value is `1`.
 
 ---
 
-`dig([side [, count [, end_step]]])`
+<a name="dig"></a>`dig([side [, count [, end_step]]])`
   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Attempt to break a number of blocks in a line in front of the turtle.
   
@@ -135,7 +135,7 @@ breaking the last block. Default is `false`.
 
 ---
 
-`digUp([side [, count [, end_step]]])`
+<a name="digUp"></a>`digUp([side [, count [, end_step]]])`
   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Attempt to break a number of blocks in a line above the turtle.
   
@@ -159,7 +159,7 @@ breaking the last block. Default is `false`.
 
 ---
 
-`digDown([side [, count [, end_step]]])`
+<a name="digDown"></a>`digDown([side [, count [, end_step]]])`
   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Attempt to break a number of blocks in a line below the turtle.
   
@@ -183,7 +183,7 @@ breaking the last block. Default is `false`.
 
 ---
 
-`attack([side [, count]])`
+<a name="attack"></a>`attack([side [, count]])`
   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Attack the entity in front of the turtle a certain number of times.
   
@@ -201,7 +201,7 @@ Default value is `1`.
 
 ---
 
-`attackUp([side [, count]])`
+<a name="attackUp"></a>`attackUp([side [, count]])`
   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Attack the entity above the turtle a certain number of times.
   
@@ -219,7 +219,7 @@ Default value is `1`.
 
 ---
 
-`attackDown([side [, count]])`
+<a name="attackDown"></a>`attackDown([side [, count]])`
   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Attack the entity below the turtle a certain number of times.
   
@@ -235,8 +235,9 @@ Default value is `1`.
 1. `number | nil` The amount of failed executions the turtle had.
 2. `number | nil` The total amount of executions called.
 
-&nbsp;
-&nbsp;
+&nbsp;  
+&nbsp;  
+
 
 ## New Methods
 
@@ -248,7 +249,7 @@ The latter section will cover the more complex looping methods to give developer
 
 ---
 
-`turnAroundLeft([count [, dig]])`
+<a name="turnAroundLeft"></a>`turnAroundLeft([count [, dig]])`
   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Rotates the turtle left 90 degrees, moves forward for `count` steps, then  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;rotates left again. If given a `count` of `0`, the turtle will simply rotate 180  
@@ -268,7 +269,7 @@ Default is `false`.
 
 ---
 
-`turnAroundRight([count [, dig]])`
+<a name="turnAroundRight"></a>`turnAroundRight([count [, dig]])`
   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Rotates the turtle right 90 degrees, moves forward for `count` steps, then  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;rotates right again. If given a `count` of `0`, the turtle will simply rotate 180  
@@ -288,7 +289,7 @@ Default is `false`.
 
 ---
 
-`shiftLeft([count [, dig]])`
+<a name="shiftLeft"></a>`shiftLeft([count [, dig]])`
   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Rotates the turtle left 90 degrees, moves forward for `count` steps, then  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;rotates back to the right to face the same direction it started with.
@@ -307,7 +308,7 @@ Default is `false`.
 
 ---
 
-`shiftRight([count [, dig]])`
+<a name="shiftRight"></a>`shiftRight([count [, dig]])`
   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Rotates the turtle right 90 degrees, moves forward for `count` steps, then  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;rotates back to the left to face the same direction it started with.
@@ -326,7 +327,7 @@ Default is `false`.
 
 ---
 
-`registerDirection(direction)`
+<a name="registerDirection"></a>`registerDirection(direction)`
   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Allows the user to register the turtle's current facing direction. The turtle  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;calibrates the orientation of its compass relative to the `direction` given,  
@@ -344,7 +345,7 @@ Should be `"north"`, `"south"`, `"east"`, or `"west"`.
 
 ---
 
-`unregisterDirection()`
+<a name="unregisterDirection"></a>`unregisterDirection()`
   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Allows the user to unregister the turtle's current facing direction, disabling  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;its internal compass entirely.
@@ -371,7 +372,7 @@ Should be `"north"`, `"south"`, `"east"`, or `"west"`.
 
 ---
 
-`getDirection()`
+<a name="getDirection"></a>`getDirection()`
   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns which cardnial direction the turtle is facing. Resulting direction  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;is based off of how `registerDirection` was calibrated.
@@ -382,7 +383,7 @@ Should be `"north"`, `"south"`, `"east"`, or `"west"`.
 
 ---
 
-`blockData()`
+<a name="blockData"></a>`blockData()`
   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Retrieves the table of information acquired by `inspect` directly without the  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`boolean` success result. Will always return a `table`, even if it's an empty  
@@ -394,7 +395,7 @@ Should be `"north"`, `"south"`, `"east"`, or `"west"`.
 
 ---
 
-`blockDataUp()`
+<a name="blockDataUp"></a>`blockDataUp()`
   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Retrieves the table of information acquired by `inspectUp` directly without  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;the `boolean` success result. Will always return a `table`, even if it's an  
@@ -406,7 +407,7 @@ Should be `"north"`, `"south"`, `"east"`, or `"west"`.
 
 ---
 
-`blockDataDown()`
+<a name="blockDataDown"></a>`blockDataDown()`
   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Retrieves the table of information acquired by `inspectDown` directly  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;without the `boolean` success result. Will always return a `table`, even  
@@ -416,8 +417,8 @@ Should be `"north"`, `"south"`, `"east"`, or `"west"`.
 
 1. `table` Information about the block scanned, if any.
 
-&nbsp;
-&nbsp;
+&nbsp;  
+&nbsp;  
 
 ## Loop Methods
 
@@ -427,7 +428,7 @@ NOTE: If any function passed as a parameter returns a **truthy** value, it will 
 
 ---
 
-`loop(fn [, stagingFn [, count]])`
+<a name="loop"></a>`loop(fn [, stagingFn [, count]])`
   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Loops a function. If a `stagingFn` function is provided, it will run in between  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;each call of `fn` but not after the final `fn` call.
@@ -446,7 +447,7 @@ Default value is `infinity`.
 
 ---
 
-`loopSwap(fn [, stagingFn [, count]])`
+<a name="loopSwap"></a>`loopSwap(fn [, stagingFn [, count]])`
   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Works identical to `loop`, with the exception that any left or right  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;instructions are swapped every iteration. This enables setups that  
@@ -467,7 +468,7 @@ Default value is `infinity`.
 
 ---
 
-`loopUntil(fn [, stagingFn [, timeout]])`
+<a name="loopUntil"></a>`loopUntil(fn [, stagingFn [, timeout]])`
   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A version of `loop` that instead of counting loops, the loop will end after a  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;certain alotted time has passed. Once the timer is up, the loop will finish  
@@ -487,7 +488,7 @@ for. Rounds to the nearest `0.05` seconds. Default value is `infinity`.
 
 ---
 
-`loopSwapUntil(fn [, stagingFn [, timeout]])`
+<a name="loopSwapUntil"></a>`loopSwapUntil(fn [, stagingFn [, timeout]])`
   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Identical to `loopUntil`, but provides the same functionality as `loopSwap`  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;where every left and right instruction are reversed every iteration to provide  
@@ -508,7 +509,7 @@ for. Rounds to the nearest `0.05` seconds. Default value is `infinity`.
 
 ---
 
-`loopTimedOut([idx])`
+<a name="loopTimedOut"></a>`loopTimedOut([idx])`
   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns whether or not a `loopUntil` or `loopSwapUntil` timeout has  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;triggered. The `idx` indicates which timer on the timeout stack to reference.  
@@ -529,7 +530,7 @@ the last timer on the timeout stack.
 
 ---
 
-`loopTimeLeft([id])`
+<a name="loopTimeLeft"></a>`loopTimeLeft([id])`
   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Works similarly to `loopTimedOut`, but returns the amount of time left  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;remaining in the loop instead.
