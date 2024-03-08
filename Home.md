@@ -3,13 +3,9 @@
 ---
 
 ## Wrapper Methods
-These are pretty self-explanitory, but it's still important to be explicit on what's new. The goal was to try to make sure these methods held the same vanilla functionality while also allowing new iterable functionality.
+These are pretty self-explanitory, but it's still important to be explicit on what's new. The goal was to try to make sure these methods held the same vanilla functionality while also allowing new iterable functionality. All of the methods listed below retain the same name and parameter setup as their vanilla ComputerCraft counterpart, with the key difference that they now include an optional `count` parameter to allow for repetition of the same method.
 
-All of the methods listed below retain the same name and parameter setup as their vanilla ComputerCraft counterpart, with the key difference that they now include an optional `count` parameter to allow for repetition of the same method.
-
-The main exception to the parity are the return values you are given. Since each method is now capable of being called multiple times with a single function call, instead of returning a `boolean` and `string` to convey a single success, you are now given two `number` values to indicate **failure count** and **total count** of calls made.
-
-This would be the only change needed between vanilla CC code and ITurtle, otherwise any vanilla CC turtle program will work solely within the ITurtle module.
+The main exception to the parity are the return values you are given. Since each method is now capable of being called multiple times with a single function call, instead of returning a `boolean` and `string` to convey a single success, you are now given two `number` values to indicate **failure count** and **total count** of calls made. This would be the only change needed between vanilla CC code and ITurtle, otherwise any vanilla CC turtle program will work solely within the ITurtle module.
 
 Note: ITurtle wraps the entire vanilla turtle library, including any default methods not listed below, so reference to `turtle` should not be needed (with the one exception listed above).
 
