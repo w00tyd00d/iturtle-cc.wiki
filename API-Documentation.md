@@ -15,7 +15,7 @@ Note: ITurtle wraps the entire vanilla turtle library, including any default met
 
 ---
 
-<code id="forward">`forward([count])`</code>
+<code id="forward">forward([count])</code>
   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Move the turtle forward by a certain number of blocks.
   
