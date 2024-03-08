@@ -15,7 +15,7 @@ Note: ITurtle wraps the entire vanilla turtle library, including any default met
 
 ---
 
-`forward([count])`
+<code id="forward">`forward([count])`</code>
   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Move the turtle forward by a certain number of blocks.
   
@@ -31,7 +31,7 @@ Default value is `1`.
    
 ---
 
-`back([count])`
+<code id="back">back([count])</code>
   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Move the turtle backwards by a certain number of blocks.
   
