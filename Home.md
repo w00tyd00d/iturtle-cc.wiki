@@ -11,7 +11,7 @@ The main exception to the parity are the return values you are given. Since each
 
 This would be the only change needed between vanilla CC code and ITurtle, otherwise any vanilla CC turtle program will work solely within the ITurtle module.
 
-Note: ITurtle wraps the entire vanilla turtle library, including any default methods not listed below, so no reference to `turtle` should be needed (with the one exception listed above).
+Note: ITurtle wraps the entire vanilla turtle library, including any default methods not listed below, so reference to `turtle` should not be needed (with the one exception listed above).
 
 ---
 
