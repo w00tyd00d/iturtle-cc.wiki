@@ -1,0 +1,5 @@
+* [Wrapper Methods](#wrapper-methods)
+  * [forward](#forward)
+  * [back](#back)
+* [New Methods](#new-methods)
+* [Loop Methods](#loop-methods)
