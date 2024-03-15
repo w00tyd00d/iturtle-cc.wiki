@@ -23,7 +23,7 @@
   * [blockData](#blockData)
   * [blockDataUp](#blockDataUp)
   * [blockDataDown](#blockDataDown)
-* [Navigation Methods]
+* [Navigation Methods](#navigation-methods)
   * [navigatePath](#navigatePath)
   * [navigateLocal](#navigateLocal)
   * [navigateToPoint](#navigateToPoint)
