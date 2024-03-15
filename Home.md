@@ -560,7 +560,7 @@ Can be: `fuel` or `nil`.
 `navigateToPoint(x, y, z [, order])`
   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Will navigate the turtle a specific coordinate in the world according to the  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;turtle's gps data and compass. Best used when data is aligned with  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;turtle's GPS data and compass. Best used when data is aligned with  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Minecraft's default coordinates and directions.
   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Parameters**
